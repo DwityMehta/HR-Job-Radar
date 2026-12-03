@@ -3,8 +3,6 @@
 "ashby:cursor:e7857cc6-cfe3-4e6e-aa23-9c48b09c4416": 1794327086,
 "ashby:decagon:856e2d2b-7378-47e6-80c3-b87c17a91670": 1793754319,
 "ashby:docker:90c0dadf-fcba-4c8d-9731-750060045dec": 1794244559,
-"ashby:elevenlabs:00686b87-a6e2-4fbc-9dd5-b3b35ad02638": 1793724893,
-"ashby:elevenlabs:b050f85c-70d5-4da6-8224-bf9f8f4c5563": 1793724893,
 "ashby:harvey:239a5672-24da-4a1d-946f-f69bcaaef81b": 1794236759,
 "ashby:harvey:940d071d-5093-44f3-97c8-afa5b78cd869": 1794611599,
 "ashby:harvey:c9432042-1f8c-4de0-82c0-9a4ecce71cf6": 1794611599,
@@ -37,7 +35,6 @@
 "greenhouse:databricks:8869088002": 1793762839,
 "greenhouse:databricks:8922726002": 1795500946,
 "greenhouse:datadog:8335703": 1793915162,
-"greenhouse:figma:6239153004": 1793724893,
 "greenhouse:figma:6240900004": 1793737373,
 "greenhouse:gusto:8260099": 1793999125,
 "greenhouse:gusto:8260696": 1794959178,
@@ -87,7 +84,6 @@
 "workday:thermofisher:/job/Pittsburgh-Pennsylvania-USA/HR-Manager_R-01376643-1": 1795204240,
 "workday:thermofisher:/job/Remote-Belgium/HR-Manager_R-01375402": 1795070720,
 "workday:thermofisher:/job/Tewksbury-Massachusetts-USA/Sr-HR-Manager--CAD-_R-01376563": 1795466823,
-"workday:thermofisher:/job/Waltham-Massachusetts-USA/Compensation-Analyst-III_R-01374684": 1793724893,
 "workday:thermofisher:/job/Waltham-Massachusetts-USA/Executive-Assistant-to-VP-HR-BioPharma-Services-Sector-and-VP-Finance-PSG_R-01376231": 1795477263,
 "workday:thermofisher:/job/Waltham-Massachusetts-USA/Sr-Manager--Communications--HR-_R-01373894": 1794445130
 }
